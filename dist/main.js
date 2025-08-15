@@ -198,8 +198,8 @@ agency.addVehicle(new Car("Car", 500, "Điều hòa", "Bảo hiểm toàn diện
 agency.addVehicle(new Car("Car", 650, "GPS dẫn đường", "Bảo hiểm toàn diện, miễn thường $500"));
 agency.addVehicle(new Motorcycle("Motorcycle", 200, "Mũ bảo hiểm đi kèm", "Bảo hiểm trách nhiệm dân sự cơ bản"));
 agency.addVehicle(new Truck("Truck", 800, "Thùng hàng lớn", "Bảo hiểm hàng hóa và phương tiện thương mại"));
-agency.addCustomer(new Customer("Nguyễn Văn A", "a@example.com", "0123456789"));
-agency.addCustomer(new Customer("Trần Thị B", "b@example.com", "0987654321"));
+agency.addCustomer(new Customer("THD", "THD@gmail.com", "0123456789"));
+agency.addCustomer(new Customer("DHT", "DHT@gmail.com", "0987654321"));
 console.log("\n--- Xe có sẵn ban đầu ---");
 agency.listAvailableVehicles();
 console.log("\n--- Khách hàng thuê xe ---");
